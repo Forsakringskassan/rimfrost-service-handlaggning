@@ -2,6 +2,22 @@
 
 Changelog of rimfrost-service-handlaggning.
 
+## 1.4.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([ba85e](https://github.com/Forsakringskassan/rimfrost-service-handlaggning/commit/ba85e9c75594565) Ulf Slunga)  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([bef68](https://github.com/Forsakringskassan/rimfrost-service-handlaggning/commit/bef6876e883676f) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([6d6df](https://github.com/Forsakringskassan/rimfrost-service-handlaggning/commit/6d6df0f24895e7f) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([92041](https://github.com/Forsakringskassan/rimfrost-service-handlaggning/commit/92041a2062ab703) renovate[bot])  
+## rimfrost-1_3 (2026-11-07)
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to cbc0db8 ([5fae4](https://github.com/Forsakringskassan/rimfrost-service-handlaggning/commit/5fae49b0d02964c) renovate[bot])  
 ## 1.3.5 (2026-11-03)
 
 ### Bug Fixes
